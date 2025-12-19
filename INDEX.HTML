@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Information Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color:black;
+            margin: 0;
+            padding: 20px;
+
+        }
+        *{
+            font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .movie-container {
+            display: flex;
+            gap: 20px;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .poster img {
+            width: 200px;
+            border-radius: 5px;
+        }
+
+        .details {
+            flex: 1;
+            color:blue;
+        }
+
+        .details h2 {
+            margin-top: 0;
+        }
+
+        .cast {
+            margin: 10px 0;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 14px;
+            color: gray;
+        }
+
+        /* Media Query for Mobile */
+        @media (max-width: 600px) {
+            .movie-container {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+
+            .poster img {
+                width: 150px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Movie Information</h1>
+</header>
+
+<main class="movie-container">
+    <section class="poster">
+        <img src="movieposter.jpg" alt="Movie Poster">,
+    </section>
+
+    <section class="details">
+        <h2>Inception</h2>
+        <p><strong>Cast:</strong></p>
+        <ul class="cast">
+            <li>DIRECTOR : VENKATESH</li>
+            <li>PRODUCER : DILRAJ</li>
+            <li>OBILIVION</li>
+        </ul>
+        <p>
+            A MAN WHO TRAVELS ENTIRE SPACE ALONE WITH LOTS OF STRUGGLES
+        </p>
+    </section>
+</main>
+
+<footer>
+    © 2025 Movie Info Page
+</footer>
+
+</body>
+</html>
